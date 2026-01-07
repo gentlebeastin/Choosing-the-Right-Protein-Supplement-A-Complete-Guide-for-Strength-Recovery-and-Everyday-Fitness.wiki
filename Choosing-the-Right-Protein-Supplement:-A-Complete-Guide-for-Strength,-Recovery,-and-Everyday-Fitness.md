@@ -23,7 +23,7 @@ Selecting a protein supplement involves more than just checking the protein gram
 
 ### Understanding the Indian Fitness and Nutrition Landscape
 
-India’s fitness community has grown rapidly, leading to increased demand for reliable and high-quality supplements. With so many brands entering the market, it becomes crucial to choose products that meet quality standards and suit Indian dietary patterns. The [best protein powder in india](https://www.gentlebeast.in/collections/protein-powder)] is one that balances protein quality, digestibility, and taste while aligning with local preferences and lifestyles. Accessibility and trust in sourcing also play an important role in long-term use.
+India’s fitness community has grown rapidly, leading to increased demand for reliable and high-quality supplements. With so many brands entering the market, it becomes crucial to choose products that meet quality standards and suit Indian dietary patterns. The [best protein powder in india](https://www.gentlebeast.in/collections/protein-powder) is one that balances protein quality, digestibility, and taste while aligning with local preferences and lifestyles. Accessibility and trust in sourcing also play an important role in long-term use.
 
 ### Protein Timing and Daily Consumption Habits
 
